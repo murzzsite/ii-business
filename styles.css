@@ -201,7 +201,7 @@ main { position: relative; z-index: 1; background: var(--bg); padding-top: var(-
 .field { background: var(--ink); color: var(--accent-ink); margin-top: var(--gap); padding: clamp(72px, 9vw, 140px) 0; }
 .field h2 { grid-column: 1 / 8; font-size: var(--step-head); }
 .field__intro { grid-column: 9 / -1; align-self: end; font-size: var(--step-body); color: #d4d9bd; }
-.docs { margin-top: clamp(48px, 6vw, 88px); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 36px var(--m); padding-inline: var(--m); }
+.docs { margin-top: clamp(48px, 6vw, 88px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px var(--m); padding-inline: var(--m); }
 .docs li strong { display: block; font-weight: 500; font-size: 1.25rem; line-height: 1.15; margin-bottom: 8px; }
 .docs li span { font-size: 1rem; color: #d4d9bd; }
 .verdicts { margin-top: clamp(56px, 7vw, 104px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
